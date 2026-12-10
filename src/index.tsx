@@ -20,7 +20,8 @@ declare const appStore: any;
 type Fix = {
   action:
     | "verify_files" | "set_proton" | "open_protondb" | "protontricks"
-    | "move_plugin" | "open_decky_store" | "open_decky_settings";
+    | "move_plugin" | "open_decky_store" | "open_decky_settings"
+    | "force_close" | "open_controller_settings" | "set_launch_options";
   label: string;
   tool: string | null;
   target: string | null;
